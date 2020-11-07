@@ -19,3 +19,4 @@
 [![](https://github.com/hyoo-ru/piterjs.org/workflows/Deploy/badge.svg)](https://github.com/hyoo-ru/piterjs.org/)
 [![](https://github.com/hyoo-ru/offer.hyoo.ru/workflows/Deploy/badge.svg)](https://github.com/hyoo-ru/offer.hyoo.ru/)
 [![](https://github.com/hyoo-ru/realworld.hyoo.ru/workflows/Deploy/badge.svg)](https://github.com/hyoo-ru/realworld.hyoo.ru/)
+[![](https://github.com/hyoo-ru/shelter.hyoo.ru/workflows/Deploy/badge.svg)](https://github.com/hyoo-ru/shelter.hyoo.ru/)
