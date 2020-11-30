@@ -4,6 +4,7 @@
 [![](https://github.com/hyoo-ru/rdf.hyoo.ru/workflows/Deploy/badge.svg)](https://github.com/hyoo-ru/rdf.hyoo.ru/actions)
 [![](https://github.com/hyoo-ru/tree.hyoo.ru/workflows/Deploy/badge.svg)](https://github.com/hyoo-ru/tree.hyoo.ru/actions)
 [![](https://github.com/hyoo-ru/calc.hyoo.ru/workflows/Deploy/badge.svg)](https://github.com/hyoo-ru/calc.hyoo.ru/actions)
+[![](https://github.com/hyoo-ru/case.hyoo.ru/workflows/Deploy/badge.svg)](https://github.com/hyoo-ru/case.hyoo.ru/actions)
 [![](https://github.com/hyoo-ru/sandbox.js.hyoo.ru/workflows/Deploy/badge.svg)](https://github.com/hyoo-ru/sandbox.js.hyoo.ru/actions)
 [![](https://github.com/hyoo-ru/bench.hyoo.ru/workflows/Deploy/badge.svg)](https://github.com/hyoo-ru/bench.hyoo.ru/actions)
 [![](https://github.com/hyoo-ru/lamps.hyoo.ru/workflows/Deploy/badge.svg)](https://github.com/hyoo-ru/lamps.hyoo.ru/actions)
